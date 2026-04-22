@@ -23,8 +23,15 @@
   pointer-events: none;
   z-index: 3;
 }
+
+.star {
+  position: fixed;
+  pointer-events: none;
+  z-index: 3;
+}
+
 .rocket.launch{
-  animation: launch 1s linear;
+  animation: launch 1s linear forwards;
 }
 @keyframes launch {
   0% {

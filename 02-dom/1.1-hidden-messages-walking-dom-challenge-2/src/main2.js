@@ -75,5 +75,10 @@ console.log(secondItem.textContent); // legs.
 > 💡 HINT: The next sibling is NOT an element (it's a comment)
 
  */
-const nextUlSibling = document.querySelector("ul").nextSibling;
-console.log(nextUlSibling.textContent); // That makes them great at crawling the web.
+let sibling = document.querySelector("ul").nextSibling;
+
+while (sibling && sibling.nodeType !== 8) { // 8 = comment node
+  sibling = sibling.nextSibling;
+}
+
+console.log(sibling.textContent); // That makes them great at crawling the web.

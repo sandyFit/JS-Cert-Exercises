@@ -3,7 +3,7 @@
 
 // 1. Initiate the Launch Sequence
 document.getElementById('launchButton').addEventListener('click', () => {
-  document.querySelector('.rocket').classList.add('launch')
+  document.querySelector(".rocket").classList.add('launch');
 })
 
 

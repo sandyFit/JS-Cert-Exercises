@@ -18,12 +18,40 @@
     <button id="hyperdriveButton">hyperdrive</button>
   </div>
 
-  <img class="rocket" src="/rocket.svg" alt="rocket">
-  <img class="star" src="/star.svg" alt="star">
-  <img class="hyperdrive-img" src="https://github.com/JavaScript-Certification/images/blob/main/images/training/3-1/hyperdrive.jpg?raw=true">
+  <img class="rocket" src="./public/rocket.svg">
+  <img class="star" src="./public/star.svg">
+  <img class="hyperdrive-img"
+    src="https://github.com/JavaScript-Certification/images/blob/main/images/training/3-1/hyperdrive.jpg?raw=true">
 
 
-  <script src="/src/main.js"></script>
+
+  <script >
+    // 1. Initiate the Launch Sequence
+      document.getElementById('launchButton').addEventListener('click', () => {
+        document.querySelector(".rocket").classList.add('launch');
+      })
+
+
+      // 2. Monitor the Control Input
+      document.querySelector('#controlInput').addEventListener('keydown', (e) => {
+        console.log(e.key)
+      })
+
+
+      // 3. Track the Mouse Coordinates
+
+      const star = document.querySelector('.star')
+      document.addEventListener('mousemove', (e) => {
+        star.style.left = `${e.clientX}px`
+        star.style.top = `${e.clientY}px`
+      })
+
+
+      // 4. Activate the Hyperdrive
+      document.querySelector('#hyperdriveButton').addEventListener('dblclick', () => {
+        document.body.classList.add('hyperdrive')
+      })
+  </script>
   <!--replace with main.js-->
 </body>
 
